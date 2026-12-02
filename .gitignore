@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.vscode/
+
+# Customer and transaction data
+ecommerce_customer*.csv
+*.parquet
+
+# Local model outputs
+*.joblib
+*.pkl
+models/
