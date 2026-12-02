@@ -3,8 +3,9 @@ __pycache__/
 .ipynb_checkpoints/
 .vscode/
 
-# Customer and transaction data
+# Ignore alternate local copies; the approved project dataset is tracked.
 ecommerce_customer*.csv
+!ecommerce_customer.csv
 *.parquet
 
 # Local model outputs

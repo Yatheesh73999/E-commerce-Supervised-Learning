@@ -22,11 +22,9 @@ Open [`ecommerce_supervised_learning.ipynb`](ecommerce_supervised_learning.ipynb
 
 The notebook uses a reproducible 80/20 train/test split. Its reported results are exploratory and depend on the supplied data; they are not performance guarantees.
 
-## Data requirements
+## Dataset
 
-The source dataset is intentionally not included. It contains customer identifiers and transaction-level attributes, so confirm that you have permission to use and share your copy before placing it in this repository.
-
-Save an authorized dataset as `ecommerce_customer.csv` in the repository root. The notebook expects these columns:
+The repository includes [`ecommerce_customer.csv`](ecommerce_customer.csv). The project owner confirmed that the data is synthetic or otherwise approved for public publication. The notebook expects these columns:
 
 ```text
 Order_ID, Customer_ID, Order_Date, Customer_Age, Customer_Segment, City,
@@ -38,7 +36,7 @@ Marketing_Source, Customer_Loyalty_Points, Website_Session_Minutes,
 Items_Viewed, Previous_Orders, Customer_Satisfaction
 ```
 
-The notebook imputes missing feature values within its preprocessing pipelines. It needs `Net_Sales` values for the regression target and valid `Order_Status` labels for the classification target.
+The notebook imputes missing feature values within its preprocessing pipelines. It needs `Net_Sales` values for the regression target and valid `Order_Status` labels for the classification target. If you replace the included file, confirm the replacement has the same schema and that you have permission to publish it.
 
 ## Run locally
 
@@ -52,7 +50,7 @@ python -m pip install -r requirements.txt
 jupyter lab
 ```
 
-Open the notebook from the repository root so its relative dataset path resolves. The dataset is ignored by Git; it will remain local.
+Open the notebook from the repository root so its relative dataset path resolves.
 
 ## Evaluation
 
@@ -63,4 +61,4 @@ Classification is evaluated with accuracy, weighted precision, recall and F1, a 
 - A random split does not establish that the models generalize to future orders, different regions, or other businesses.
 - The project is exploratory and does not include temporal validation or deployment monitoring.
 - Review input features for target leakage and suitability before interpreting scores or using predictions for business decisions.
-- Customer and transaction data may be sensitive; do not commit private or unlicensed data.
+- Customer and transaction data may be sensitive; do not commit private or unlicensed replacement data.
